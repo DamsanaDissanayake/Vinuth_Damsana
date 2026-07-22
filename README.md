@@ -9,7 +9,10 @@
 
 <h3 align="center">Connect with me:</h3>
 <p align="center">
-<h2 align="center">vinuthdamsana@gmail.com</h2>
+<h2 align="center">
+  <label>Email:</label>
+  <a href="mailto:vinuthdamsana@gmail.com"> vinuthdamsana@gmail.com </a>
+</h2>
 </p>
 
 ---
